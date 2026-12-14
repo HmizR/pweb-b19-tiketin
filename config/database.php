@@ -1,6 +1,6 @@
 <?php
 // Sesuaikan BASE_URL dengan nama folder di htdocs (contoh: http://localhost/tiketin)
-define('BASE_URL', '.');
+define('BASE_URL', '');
 
 // Muat konfigurasi lokal dari .env di direktori utama proyek.
 $envPath = dirname(__DIR__) . DIRECTORY_SEPARATOR . '.env';
