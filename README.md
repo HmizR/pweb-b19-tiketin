@@ -4,9 +4,10 @@ Sistem informasi manajemen tiket event (PHP Native, MySQL, Bootstrap 5).
 
 ## Cara menjalankan
 1. Salin folder `tiketin` ke `htdocs` (XAMPP). Jika nama folder berbeda, ubah `BASE_URL` di `config/database.php`.
-2. Nyalakan Apache dan MySQL, lalu impor `database/tiketin.sql` lewat phpMyAdmin.
-3. Buka `http://localhost/tiketin`.
-4. Login: username `admin`, password `admin123`.
+2. Salin `.env.example` menjadi `.env`, lalu isi `DB_HOST`, `DB_NAME`, `DB_USER`, dan `DB_PASSWORD` sesuai konfigurasi MySQL lokal.
+3. Nyalakan Apache dan MySQL, lalu impor `database/tiketin.sql` lewat phpMyAdmin.
+4. Buka `http://localhost/tiketin`.
+5. Login: username `admin`, password `admin123`.
 
 ## Konvensi tim
 - Semua query lewat `q($sql, $params)` (otomatis prepared statement).
