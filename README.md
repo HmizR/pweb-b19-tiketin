@@ -5,7 +5,7 @@
 | 5025251246 | Hamizan Rifqi Afandi | Pemrograman Web (B) |
 | 5025251253 | Darryl Ardan Wicaksono | Pemrograman Web (B) |
 
-> **Live Website:** https://pweb.kubela.id/final-project/
+> **Live Website:** https://pweb.kubela.id/tiketin/
 >
 > **Source Code:** https://github.com/HmizR/pweb-b19-tiketin
 
